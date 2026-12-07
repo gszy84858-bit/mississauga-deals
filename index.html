@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mississauga Grocery Deals | 密西沙加超市特价</title>
+  <style>
+    :root {
+      --bg: #f5f7f6;
+      --card: #ffffff;
+      --text: #18221e;
+      --muted: #5c6b64;
+      --accent: #157347;
+      --accent-soft: #e6f4ed;
+      --border: #dfe6e2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 88px;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 1.25rem;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .store-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 12px 16px 4px;
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    main {
+      padding: 12px 16px;
+      display: grid;
+      gap: 12px;
+    }
+    .deal-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .store-tag {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+    .item-name {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .item-en {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2px;
+    }
+    .price-box {
+      text-align: right;
+      min-width: 76px;
+    }
+    .price {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .unit {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .add-btn {
+      margin-top: 6px;
+      border: 1px solid var(--accent);
+      background: #fff;
+      color: var(--accent);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .add-btn.picked {
+      background: var(--accent);
+      color: #fff;
+    }
+    .list-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .list-panel h2 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+    }
+    .list-panel ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+    }
+    .bottom-search {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      z-index: 20;
+    }
+    .bottom-search input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    .bottom-search input:focus {
+      border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mississauga Grocery Deals</h1>
+    <p class="subtitle">密西沙加本周特价雷达 · 中英双语比价与清单</p>
+  </header>
+
+  <div class="store-bar" id="storeBar"></div>
+
+  <main>
+    <section id="dealsList"></section>
+    <section class="list-panel">
+      <h2>我的购物清单 (<span id="pickedCount">0</span>)</h2>
+      <ul id="pickedList">
+        <li>点击上方商品右侧“加入清单”即可勾选</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="bottom-search">
+    <input id="searchInput" type="search" placeholder="搜索商品名称 / Search item (如: 鸡翅, milk, 番茄)..." />
+  </div>
+
+  <script>
+    const DEALS = [
+      { id: 1, store: "大统华 T&T", cn: "新鲜鸡中翅", en: "Fresh Chicken Mid-Joint Wings", price: "$5.99", unit: "/ lb" },
+      { id: 2, store: "No Frills", cn: "全脂牛奶 4L", en: "Whole Milk 4L Bag", price: "$5.49", unit: "/ bag" },
+      { id: 3, store: "Food Basics", cn: "温室番茄", en: "Hothouse Tomatoes", price: "$1.49", unit: "/ lb" },
+      { id: 4, store: "元明 Nation", cn: "上海青 / 青江菜", en: "Shanghai Bok Choy", price: "$1.29", unit: "/ lb" },
+      { id: 5, store: "FreshCo", cn: "去骨鸡胸肉", en: "Boneless Skinless Chicken Breast", price: "$4.88", unit: "/ lb" }
+    ];
+
+    let activeStore = "全部";
+    let keyword = "";
+    const pickedIds = new Set();
+
+    const stores = ["全部", ...Array.from(new Set(DEALS.map(d => d.store)))];
+    const storeBar = document.getElementById("storeBar");
+    const dealsList = document.getElementById("dealsList");
+    const searchInput = document.getElementById("searchInput");
+    const pickedCount = document.getElementById("pickedCount");
+    const pickedList = document.getElementById("pickedList");
+
+    function renderStores() {
+      storeBar.innerHTML = "";
+      stores.forEach(st => {
+        const btn = document.createElement("button");
+        btn.className = "chip" + (st === activeStore ? " active" : "");
+        btn.textContent = st;
+        btn.onclick = () => {
+          activeStore = st;
+          renderStores();
+          renderDeals();
+        };
+        storeBar.appendChild(btn);
+      });
+    }
+
+    function togglePick(id) {
+      if (pickedIds.has(id)) pickedIds.delete(id);
+      else pickedIds.add(id);
+      renderDeals();
+      renderPicked();
+    }
+
+    function renderPicked() {
+      const selected = DEALS.filter(d => pickedIds.has(d.id));
+      pickedCount.textContent = selected.length;
+      if (!selected.length) {
+        pickedList.innerHTML = "<li>点击上方商品右侧“加入清单”即可勾选</li>";
+        return;
+      }
+      pickedList.innerHTML = selected
+        .map(d => `<li><strong>[${d.store}]</strong> ${d.cn} (${d.en}) — <b>${d.price}</b> ${d.unit}</li>`)
+        .join("");
+    }
+
+    function renderDeals() {
+      const q = keyword.trim().toLowerCase();
+      const filtered = DEALS.filter(d => {
+        const matchStore = activeStore === "全部" || d.store === activeStore;
+        const matchText = !q || d.cn.toLowerCase().includes(q) || d.en.toLowerCase().includes(q) || d.store.toLowerCase().includes(q);
+        return matchStore && matchText;
+      });
+
+      if (!filtered.length) {
+        dealsList.innerHTML = `<div class="deal-card"><div>没有找到匹配“${keyword}”的特价商品</div></div>`;
+        return;
+      }
+
+      dealsList.innerHTML = filtered.map(d => {
+        const picked = pickedIds.has(d.id);
+        return `
+          <div class="deal-card">
+            <div>
+              <span class="store-tag">${d.store}</span>
+              <div class="item-name">${d.cn}</div>
+              <div class="item-en">${d.en}</div>
+            </div>
+            <div class="price-box">
+              <div class="price">${d.price}</div>
+              <div class="unit">${d.unit}</div>
+              <button class="add-btn ${picked ? "picked" : ""}" onclick="togglePick(${d.id})">
+                ${picked ? "已加入" : "+ 清单"}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    searchInput.addEventListener("input", e => {
+      keyword = e.target.value;
+      renderDeals();
+    });
+
+    renderStores();
+    renderDeals();
+    renderPicked();
+  </script>
+</body>
+</html>
