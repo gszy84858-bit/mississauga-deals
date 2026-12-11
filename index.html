@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mississauga Grocery Deals | 密西沙加超市特价</title>
+  
+  <!-- 微信分享卡片专属代码 (Open Graph) -->
+  <meta property="og:title" content="密西沙加超市特价雷达 | Mississauga Grocery Deals" />
+  <meta property="og:description" content="中英双语比价，一键生成购物清单，看看去哪家超市买最划算！" />
+  <meta property="og:type" content="website" />
+  <!-- 下面这行使用了代码生成的 SVG 图片作为封面 -->
+  <meta property="og:image" content="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500' viewBox='0 0 500 500'%3E%3Crect width='500' height='500' fill='%23157347'/%3E%3Ccircle cx='250' cy='220' r='110' fill='%23e6f4ed'/%3E%3Cpath d='M 160 270 L 340 270 L 360 350 L 140 350 Z' fill='%23157347'/%3E%3Ccircle cx='190' cy='380' r='18' fill='%23e6f4ed'/%3E%3Ccircle cx='310' cy='380' r='18' fill='%23e6f4ed'/%3E%3Cpath d='M 140 270 L 120 200 L 90 200' stroke='%23e6f4ed' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Crect x='210' y='290' width='80' height='40' rx='8' fill='%23e6f4ed'/%3E%3Ctext x='250' y='430' font-family='-apple-system,sans-serif' font-size='32' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3E密西沙加省钱雷达%3C/text%3E%3Ctext x='250' y='465' font-family='-apple-system,sans-serif' font-size='20' fill='%23e6f4ed' text-anchor='middle'%3EGrocery Deals in Mississauga%3C/text%3E%3C/svg%3E" />
+
   <style>
     :root {
       --bg: #f5f7f6;
@@ -186,8 +194,7 @@
   </div>
 
   <script>
-    // 显式门店主数据：门店不再从 DEALS 隐式生成。
-    // BTrust 与新华都的官方中文名/地址仍需核实，未核实前不写死为事实。
+    // 显式门店主数据
     const STORES = [
       { id: "no-frills",   cn: "No Frills",   en: "No Frills",             priceScope: "chain_or_zone" },
       { id: "food-basics", cn: "Food Basics", en: "Food Basics",           priceScope: "chain_or_zone" },
@@ -197,8 +204,7 @@
       { id: "freshco",     cn: "FreshCo",      en: "FreshCo",                priceScope: "chain_or_zone" }
     ];
 
-    // 示例数据：价格、有效期和来源状态均为演示用途。
-    // price 为数字，便于后续计算小计；显示时再格式化。
+    // 示例数据
     const DEALS = [
       {
         id: "nf-milk-4l", storeId: "no-frills",
