@@ -13,6 +13,9 @@
       --accent: #157347;
       --accent-soft: #e6f4ed;
       --border: #dfe6e2;
+      --warn-bg: #fff7e6;
+      --warn-border: #f0d9a8;
+      --warn-text: #7a5a12;
     }
     * { box-sizing: border-box; }
     body {
@@ -30,14 +33,17 @@
       top: 0;
       z-index: 10;
     }
-    h1 {
-      margin: 0 0 4px;
-      font-size: 1.25rem;
-    }
-    .subtitle {
-      margin: 0;
-      font-size: 0.85rem;
-      color: var(--muted);
+    h1 { margin: 0 0 4px; font-size: 1.25rem; }
+    .subtitle { margin: 0; font-size: 0.85rem; color: var(--muted); }
+    .notice {
+      margin: 10px 16px 0;
+      padding: 8px 10px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: 8px;
+      font-size: 0.78rem;
+      line-height: 1.4;
     }
     .store-bar {
       display: flex;
@@ -55,16 +61,8 @@
       white-space: nowrap;
       cursor: pointer;
     }
-    .chip.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-    main {
-      padding: 12px 16px;
-      display: grid;
-      gap: 12px;
-    }
+    .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    main { padding: 12px 16px; display: grid; gap: 12px; }
     .deal-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -85,28 +83,23 @@
       border-radius: 6px;
       margin-bottom: 6px;
     }
-    .item-name {
-      font-weight: 600;
-      font-size: 1rem;
+    .status-tag {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 0.68rem;
+      color: var(--warn-text);
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      padding: 1px 6px;
+      border-radius: 6px;
     }
-    .item-en {
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 2px;
-    }
-    .price-box {
-      text-align: right;
-      min-width: 76px;
-    }
-    .price {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--accent);
-    }
-    .unit {
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
+    .item-name { font-weight: 600; font-size: 1rem; }
+    .item-en { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+    .item-meta { color: var(--muted); font-size: 0.72rem; margin-top: 6px; line-height: 1.4; }
+    .price-box { text-align: right; min-width: 86px; }
+    .price { font-size: 1.15rem; font-weight: 700; color: var(--accent); }
+    .unit { font-size: 0.75rem; color: var(--muted); }
+    .unit-price { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
     .add-btn {
       margin-top: 6px;
       border: 1px solid var(--accent);
@@ -117,9 +110,14 @@
       font-size: 0.8rem;
       cursor: pointer;
     }
-    .add-btn.picked {
-      background: var(--accent);
-      color: #fff;
+    .add-btn.picked { background: var(--accent); color: #fff; }
+    .empty-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      color: var(--muted);
+      font-size: 0.9rem;
     }
     .list-panel {
       background: var(--card);
@@ -127,20 +125,21 @@
       border-radius: 12px;
       padding: 14px;
     }
-    .list-panel h2 {
-      margin: 0 0 8px;
-      font-size: 1rem;
+    .list-panel h2 { margin: 0 0 8px; font-size: 1rem; }
+    .list-panel ul { margin: 0; padding-left: 18px; font-size: 0.9rem; }
+    .store-group { margin-top: 10px; }
+    .store-group h3 { margin: 0 0 4px; font-size: 0.88rem; }
+    .store-group .subtotal { font-size: 0.78rem; color: var(--muted); margin-top: 4px; }
+    .total-line {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.85rem;
     }
-    .list-panel ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 0.9rem;
-    }
+    .hint { font-size: 0.76rem; color: var(--muted); margin-top: 8px; line-height: 1.4; }
     .bottom-search {
       position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
+      left: 0; right: 0; bottom: 0;
       background: var(--card);
       border-top: 1px solid var(--border);
       padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
@@ -154,9 +153,7 @@
       font-size: 0.95rem;
       outline: none;
     }
-    .bottom-search input:focus {
-      border-color: var(--accent);
-    }
+    .bottom-search input:focus { border-color: var(--accent); }
   </style>
 </head>
 <body>
@@ -165,15 +162,22 @@
     <p class="subtitle">密西沙加本周特价雷达 · 中英双语比价与清单</p>
   </header>
 
+  <div class="notice">
+    示例数据，非实时价格。仅用于验证界面与门店结构，不可作为购物依据。
+    每条价格均标注来源状态，真实数据接入前不会显示为已核验价格。
+  </div>
+
   <div class="store-bar" id="storeBar"></div>
 
   <main>
     <section id="dealsList"></section>
     <section class="list-panel">
       <h2>我的购物清单 (<span id="pickedCount">0</span>)</h2>
-      <ul id="pickedList">
-        <li>点击上方商品右侧“加入清单”即可勾选</li>
-      </ul>
+      <div id="pickedSummary"></div>
+      <p class="hint">
+        本示例只统计已加入清单的商品，不是完整购物清单优化。
+        缺失商品不会被按 $0 计算，也不会显示“整单最低价”。
+      </p>
     </section>
   </main>
 
@@ -182,33 +186,218 @@
   </div>
 
   <script>
-    const DEALS = [
-      { id: 1, store: "大统华 T&T", cn: "新鲜鸡中翅", en: "Fresh Chicken Mid-Joint Wings", price: "$5.99", unit: "/ lb" },
-      { id: 2, store: "No Frills", cn: "全脂牛奶 4L", en: "Whole Milk 4L Bag", price: "$5.49", unit: "/ bag" },
-      { id: 3, store: "Food Basics", cn: "温室番茄", en: "Hothouse Tomatoes", price: "$1.49", unit: "/ lb" },
-      { id: 4, store: "元明 Nation", cn: "上海青 / 青江菜", en: "Shanghai Bok Choy", price: "$1.29", unit: "/ lb" },
-      { id: 5, store: "FreshCo", cn: "去骨鸡胸肉", en: "Boneless Skinless Chicken Breast", price: "$4.88", unit: "/ lb" }
+    // 显式门店主数据：门店不再从 DEALS 隐式生成。
+    // BTrust 与新华都的官方中文名/地址仍需核实，未核实前不写死为事实。
+    const STORES = [
+      { id: "no-frills",   cn: "No Frills",   en: "No Frills",             priceScope: "chain_or_zone" },
+      { id: "food-basics", cn: "Food Basics", en: "Food Basics",           priceScope: "chain_or_zone" },
+      { id: "yuan-ming",   cn: "元明",         en: "Yuan Ming Supermarket",  priceScope: "store" },
+      { id: "btrust",      cn: "BTrust",       en: "BTrust Supermarket",     priceScope: "store" },
+      { id: "xin-hua-du",  cn: "新华都",       en: "Xin Hua Du Supermarket", priceScope: "store" },
+      { id: "freshco",     cn: "FreshCo",      en: "FreshCo",                priceScope: "chain_or_zone" }
     ];
 
-    let activeStore = "全部";
+    // 示例数据：价格、有效期和来源状态均为演示用途。
+    // price 为数字，便于后续计算小计；显示时再格式化。
+    const DEALS = [
+      {
+        id: "nf-milk-4l", storeId: "no-frills",
+        cn: "全脂牛奶 4L", en: "Whole Milk 4L Bag",
+        aliases: ["牛奶", "milk", "whole milk", "4l"],
+        price: 5.49, priceUnit: "CAD/bag", unitPriceText: "$1.37/L",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "nf-eggs-12", storeId: "no-frills",
+        cn: "大鸡蛋 12枚", en: "Large Eggs 12 Count",
+        aliases: ["鸡蛋", "eggs", "egg"],
+        price: 3.99, priceUnit: "CAD/each", unitPriceText: "$0.33/each",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "nf-banana", storeId: "no-frills",
+        cn: "香蕉", en: "Bananas",
+        aliases: ["香蕉", "banana"],
+        price: 0.59, priceUnit: "CAD/lb", unitPriceText: "$1.30/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "fb-tomato", storeId: "food-basics",
+        cn: "温室番茄", en: "Hothouse Tomatoes",
+        aliases: ["番茄", "西红柿", "tomato", "tomatoes"],
+        price: 1.49, priceUnit: "CAD/lb", unitPriceText: "$3.28/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "fb-chicken-breast", storeId: "food-basics",
+        cn: "去骨鸡胸肉", en: "Boneless Skinless Chicken Breast",
+        aliases: ["鸡胸", "鸡胸肉", "chicken breast"],
+        price: 4.88, priceUnit: "CAD/lb", unitPriceText: "$10.76/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "fb-pasta", storeId: "food-basics",
+        cn: "意大利面 900g", en: "Spaghetti 900g",
+        aliases: ["意面", "意大利面", "pasta", "spaghetti"],
+        price: 1.25, priceUnit: "CAD/each", unitPriceText: "$1.39/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "ym-bok-choy", storeId: "yuan-ming",
+        cn: "上海青 / 青江菜", en: "Shanghai Bok Choy",
+        aliases: ["上海青", "青江菜", "bok choy", "青菜"],
+        price: 1.29, priceUnit: "CAD/lb", unitPriceText: "$2.84/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "ym-chicken-wing", storeId: "yuan-ming",
+        cn: "新鲜鸡中翅", en: "Fresh Chicken Mid-Joint Wings",
+        aliases: ["鸡翅", "鸡中翅", "chicken wings", "wing"],
+        price: 5.99, priceUnit: "CAD/lb", unitPriceText: "$13.21/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "ym-rice-10kg", storeId: "yuan-ming",
+        cn: "东北大米 10kg", en: "Northeast Rice 10kg",
+        aliases: ["大米", "米", "rice", "东北米"],
+        price: 18.99, priceUnit: "CAD/bag", unitPriceText: "$1.90/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "bt-pork-belly", storeId: "btrust",
+        cn: "猪五花肉", en: "Pork Belly",
+        aliases: ["五花肉", "猪五花", "pork belly"],
+        price: 6.99, priceUnit: "CAD/lb", unitPriceText: "$15.41/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "bt-napa", storeId: "btrust",
+        cn: "大白菜", en: "Napa Cabbage",
+        aliases: ["白菜", "大白菜", "napa", "cabbage"],
+        price: 0.99, priceUnit: "CAD/lb", unitPriceText: "$2.18/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "bt-tofu", storeId: "btrust",
+        cn: "嫩豆腐", en: "Soft Tofu",
+        aliases: ["豆腐", "tofu"],
+        price: 2.49, priceUnit: "CAD/each", unitPriceText: "$2.49/each",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "xhd-longan", storeId: "xin-hua-du",
+        cn: "龙眼", en: "Longan",
+        aliases: ["龙眼", "桂圆", "longan"],
+        price: 2.99, priceUnit: "CAD/lb", unitPriceText: "$6.59/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "xhd-soy-sauce", storeId: "xin-hua-du",
+        cn: "生抽 500mL", en: "Light Soy Sauce 500mL",
+        aliases: ["生抽", "酱油", "soy sauce"],
+        price: 3.99, priceUnit: "CAD/each", unitPriceText: "$7.98/L",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "xhd-dumpling", storeId: "xin-hua-du",
+        cn: "速冻水饺", en: "Frozen Dumplings",
+        aliases: ["水饺", "饺子", "dumpling", "dumplings"],
+        price: 6.99, priceUnit: "CAD/bag", unitPriceText: "—",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "fc-chicken-breast", storeId: "freshco",
+        cn: "去骨鸡胸肉", en: "Boneless Skinless Chicken Breast",
+        aliases: ["鸡胸", "鸡胸肉", "chicken breast"],
+        price: 4.88, priceUnit: "CAD/lb", unitPriceText: "$10.76/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "fc-broccoli", storeId: "freshco",
+        cn: "西兰花", en: "Broccoli",
+        aliases: ["西兰花", "broccoli"],
+        price: 1.99, priceUnit: "CAD/each", unitPriceText: "$1.99/each",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      },
+      {
+        id: "fc-yogurt", storeId: "freshco",
+        cn: "酸奶 750g", en: "Yogurt 750g",
+        aliases: ["酸奶", "yogurt"],
+        price: 3.49, priceUnit: "CAD/each", unitPriceText: "$4.65/kg",
+        validFrom: "2026-12-10", validTo: "2026-12-16", observedAt: "2026-12-10",
+        sourceId: "manual-sample", verificationStatus: "sample_unverified", matchType: "exact"
+      }
+    ];
+
+    let activeStoreId = "all";
     let keyword = "";
     const pickedIds = new Set();
 
-    const stores = ["全部", ...Array.from(new Set(DEALS.map(d => d.store)))];
     const storeBar = document.getElementById("storeBar");
     const dealsList = document.getElementById("dealsList");
     const searchInput = document.getElementById("searchInput");
     const pickedCount = document.getElementById("pickedCount");
-    const pickedList = document.getElementById("pickedList");
+    const pickedSummary = document.getElementById("pickedSummary");
+
+    function escapeHtml(value) {
+      return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function getStore(storeId) {
+      return STORES.find(s => s.id === storeId);
+    }
+
+    function getStoreLabel(storeId) {
+      const store = getStore(storeId);
+      if (!store) return "未知门店";
+      if (store.cn && store.cn !== store.en) return `${store.cn} / ${store.en}`;
+      return store.en;
+    }
+
+    function money(value) {
+      return `$${value.toFixed(2)}`;
+    }
 
     function renderStores() {
       storeBar.innerHTML = "";
-      stores.forEach(st => {
+      const allBtn = document.createElement("button");
+      allBtn.className = "chip" + (activeStoreId === "all" ? " active" : "");
+      allBtn.textContent = "全部";
+      allBtn.onclick = () => {
+        activeStoreId = "all";
+        renderStores();
+        renderDeals();
+      };
+      storeBar.appendChild(allBtn);
+
+      STORES.forEach(store => {
         const btn = document.createElement("button");
-        btn.className = "chip" + (st === activeStore ? " active" : "");
-        btn.textContent = st;
+        btn.className = "chip" + (store.id === activeStoreId ? " active" : "");
+        btn.textContent = store.cn || store.en;
         btn.onclick = () => {
-          activeStore = st;
+          activeStoreId = store.id;
           renderStores();
           renderDeals();
         };
@@ -226,41 +415,82 @@
     function renderPicked() {
       const selected = DEALS.filter(d => pickedIds.has(d.id));
       pickedCount.textContent = selected.length;
+
       if (!selected.length) {
-        pickedList.innerHTML = "<li>点击上方商品右侧“加入清单”即可勾选</li>";
+        pickedSummary.innerHTML = '<p class="hint">还没有加入商品。点击上方商品右侧“+ 清单”即可开始。</p>';
         return;
       }
-      pickedList.innerHTML = selected
-        .map(d => `<li><strong>[${d.store}]</strong> ${d.cn} (${d.en}) — <b>${d.price}</b> ${d.unit}</li>`)
-        .join("");
+
+      const groups = new Map();
+      selected.forEach(deal => {
+        if (!groups.has(deal.storeId)) groups.set(deal.storeId, []);
+        groups.get(deal.storeId).push(deal);
+      });
+
+      let html = "";
+      let grandTotal = 0;
+      groups.forEach((items, storeId) => {
+        const subtotal = items.reduce((sum, d) => sum + d.price, 0);
+        grandTotal += subtotal;
+        html += `<div class="store-group">`;
+        html += `<h3>${escapeHtml(getStoreLabel(storeId))}</h3>`;
+        html += `<ul>`;
+        items.forEach(d => {
+          html += `<li>${escapeHtml(d.cn)}（${escapeHtml(d.en)}）— <b>${money(d.price)}</b> ${escapeHtml(d.priceUnit)}</li>`;
+        });
+        html += `</ul>`;
+        html += `<div class="subtotal">已选 ${items.length} 件 · 可确认小计 ${money(subtotal)}</div>`;
+        html += `</div>`;
+      });
+
+      html += `<div class="total-line"><b>已选商品可确认合计：${money(grandTotal)}</b></div>`;
+      pickedSummary.innerHTML = html;
     }
 
     function renderDeals() {
       const q = keyword.trim().toLowerCase();
       const filtered = DEALS.filter(d => {
-        const matchStore = activeStore === "全部" || d.store === activeStore;
-        const matchText = !q || d.cn.toLowerCase().includes(q) || d.en.toLowerCase().includes(q) || d.store.toLowerCase().includes(q);
+        const matchStore = activeStoreId === "all" || d.storeId === activeStoreId;
+        const storeLabel = getStoreLabel(d.storeId).toLowerCase();
+        const haystack = [
+          d.cn, d.en, storeLabel,
+          ...(Array.isArray(d.aliases) ? d.aliases : [])
+        ].join(" ").toLowerCase();
+        const matchText = !q || haystack.includes(q);
         return matchStore && matchText;
       });
 
       if (!filtered.length) {
-        dealsList.innerHTML = `<div class="deal-card"><div>没有找到匹配“${keyword}”的特价商品</div></div>`;
+        const store = activeStoreId === "all" ? null : getStore(activeStoreId);
+        let message = `没有找到匹配“${escapeHtml(keyword)}”的示例商品。`;
+        if (store) message += ` ${escapeHtml(store.cn || store.en)} 当前没有可显示的示例数据。`;
+        dealsList.innerHTML = `<div class="empty-card">${message}</div>`;
         return;
       }
 
       dealsList.innerHTML = filtered.map(d => {
         const picked = pickedIds.has(d.id);
+        const statusText = d.verificationStatus === "sample_unverified" ? "示例 · 待核验" : "已核验";
         return `
           <div class="deal-card">
             <div>
-              <span class="store-tag">${d.store}</span>
-              <div class="item-name">${d.cn}</div>
-              <div class="item-en">${d.en}</div>
+              <div>
+                <span class="store-tag">${escapeHtml(getStoreLabel(d.storeId))}</span>
+                <span class="status-tag">${escapeHtml(statusText)}</span>
+              </div>
+              <div class="item-name">${escapeHtml(d.cn)}</div>
+              <div class="item-en">${escapeHtml(d.en)}</div>
+              <div class="item-meta">
+                有效期 ${escapeHtml(d.validFrom)} 至 ${escapeHtml(d.validTo)} ·
+                观察于 ${escapeHtml(d.observedAt)} ·
+                来源 ${escapeHtml(d.sourceId)}
+              </div>
             </div>
             <div class="price-box">
-              <div class="price">${d.price}</div>
-              <div class="unit">${d.unit}</div>
-              <button class="add-btn ${picked ? "picked" : ""}" onclick="togglePick(${d.id})">
+              <div class="price">${money(d.price)}</div>
+              <div class="unit">${escapeHtml(d.priceUnit)}</div>
+              <div class="unit-price">${escapeHtml(d.unitPriceText || "单位价格待算")}</div>
+              <button class="add-btn ${picked ? "picked" : ""}" onclick="togglePick('${escapeHtml(d.id)}')">
                 ${picked ? "已加入" : "+ 清单"}
               </button>
             </div>
