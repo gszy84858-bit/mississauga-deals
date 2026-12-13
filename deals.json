@@ -1,24 +1,5 @@
 {
   "validPeriod": "Dec 10 – Dec 17, 2026",
-  "updatedAt": "2026-12-12 20:24 EST",
-  "deals": [
-    { "id": 1, "store": "No Frills", "cn": "去骨去皮鸡胸肉", "en": "Boneless Skinless Chicken Breast", "price": "$4.44", "unit": "/ lb" },
-    { "id": 2, "store": "No Frills", "cn": "Neilson 牛奶 4L 袋装", "en": "Neilson Trutaste Milk 4L Bag", "price": "$4.99", "unit": "/ bag" },
-    { "id": 3, "store": "No Frills", "cn": "大号白鸡蛋 18枚装", "en": "Gray Ridge Large White Eggs 18pk", "price": "$4.99", "unit": "/ 18pk" },
-    { "id": 4, "store": "No Frills", "cn": "胡萝卜 / 黄洋葱 3lb (PC)", "en": "Carrots or Yellow Onions 3lb (PC Optimum)", "price": "$0.97", "unit": "/ 3lb" },
-    { "id": 5, "store": "No Frills", "cn": "土豆 10lb 袋装", "en": "Red, Russet or Yellow Potatoes 10lb", "price": "$3.99", "unit": "/ 10lb" },
-    { "id": 6, "store": "No Frills", "cn": "Cook's 火腿", "en": "Cook's Ham", "price": "$1.99", "unit": "/ lb" },
-    { "id": 7, "store": "No Frills", "cn": "Catelli 意面酱 600mL (PC)", "en": "Catelli Garden Select Pasta Sauce (PC Optimum)", "price": "$0.98", "unit": "/ ea" },
-    { "id": 8, "store": "Food Basics", "cn": "去骨去皮鸡胸肉", "en": "Boneless Skinless Chicken Breast", "price": "$4.98", "unit": "/ lb" },
-    { "id": 9, "store": "Food Basics", "cn": "Lactantia 牛奶 2L", "en": "Lactantia Purfiltre Milk 2L", "price": "$3.98", "unit": "/ 2L" },
-    { "id": 10, "store": "Food Basics", "cn": "绿卷心菜", "en": "Green Cabbage", "price": "$0.99", "unit": "/ lb" },
-    { "id": 11, "store": "Food Basics", "cn": "罗马生菜心", "en": "Andy Boy Romaine Hearts", "price": "$1.99", "unit": "/ pk" },
-    { "id": 12, "store": "Food Basics", "cn": "白面包棍 / 酸面包棍", "en": "Bakery2 White or Sourdough Baguette", "price": "$0.99", "unit": "/ ea" },
-    { "id": 13, "store": "Food Basics", "cn": "金宝浓汤罐头", "en": "Campbell's Condensed Soup", "price": "$0.99", "unit": "/ can" },
-    { "id": 14, "store": "Food Basics", "cn": "麦斯威尔咖啡 900g", "en": "Maxwell House Coffee 900g", "price": "$15.99", "unit": "/ 900g" },
-    { "id": 15, "store": "FreshCo", "cn": "红王子苹果", "en": "Red Prince Apples", "price": "$0.96", "unit": "/ lb" },
-    { "id": 16, "store": "FreshCo", "cn": "红石榴", "en": "Pomegranates", "price": "$1.23", "unit": "/ ea" },
-    { "id": 17, "store": "FreshCo", "cn": "家乐氏麦片 250–365g", "en": "Kellogg's Cereal 250-365g", "price": "$3.79", "unit": "/ box" },
-    { "id": 18, "store": "大统华 T&T", "cn": "白萝卜（至 12/17）", "en": "White Radish (Valid thru Dec 17)", "price": "$0.98", "unit": "/ lb" }
-  ]
+  "updatedAt": "2026-12-12 21:12 EST",
+  "deals": []
 }
