@@ -1,5 +1,71 @@
+
 {
   "validPeriod": "Dec 10 – Dec 17, 2026",
-  "updatedAt": "2026-12-12 21:12 EST",
-  "deals": []
+  "updatedAt": "2026-12-12 21:19 EST",
+  "deals": [
+    {
+      "id": 1,
+      "store": "Food Basics",
+      "cn": "热带黄金菠萝",
+      "en": "Tropical Gold Pineapple",
+      "price": "$2.83",
+      "unit": "/ ea"
+    },
+    {
+      "id": 2,
+      "store": "Food Basics",
+      "cn": "Lactantia 奶油 / Beatrice 酪乳",
+      "en": "Lactantia Cream 473mL-1L or Beatrice Buttermilk 1L",
+      "price": "$2.98",
+      "unit": "/ ea"
+    },
+    {
+      "id": 3,
+      "store": "Food Basics",
+      "cn": "Black Diamond 奶酪 / Galbani 马苏里拉",
+      "en": "Black Diamond Cheese 400g/Shreds 320g or Galbani Mozzarella 500g",
+      "price": "$4.99",
+      "unit": "/ ea"
+    },
+    {
+      "id": 4,
+      "store": "Food Basics",
+      "cn": "Lactantia 2L 牛奶 / Olympic 酸奶 / 巧克力奶",
+      "en": "Lactantia PurFiltre Milk 2L, Olympic Yogurt 650g or Beatrice Chocolate Milk 2L",
+      "price": "$3.98",
+      "unit": "/ ea"
+    },
+    {
+      "id": 5,
+      "store": "Food Basics",
+      "cn": "Irresistible 冰淇淋 1.5L / 冰棍 4支装",
+      "en": "Irresistible Ice Cream 1.5L or Novelties 4's",
+      "price": "$3.97",
+      "unit": "/ ea"
+    },
+    {
+      "id": 6,
+      "store": "Food Basics",
+      "cn": "Dr. Oetker Giuseppe 冷冻披萨",
+      "en": "Dr. Oetker Giuseppe Pizza 480-785g",
+      "price": "$3.97",
+      "unit": "/ ea"
+    },
+    {
+      "id": 7,
+      "store": "Food Basics",
+      "cn": "Ruffles 薯片 / Cheetos 芝士条",
+      "en": "Ruffles Potato Chips or Cheetos 180-285g",
+      "price": "$2.98",
+      "unit": "/ ea"
+    },
+    {
+      "id": 8,
+      "store": "Food Basics",
+      "cn": "Schneiders 萨拉米香肠棒",
+      "en": "Schneiders Pepperettes 225-375g",
+      "price": "$4.96",
+      "unit": "/ ea"
+    }
+  ]
 }
