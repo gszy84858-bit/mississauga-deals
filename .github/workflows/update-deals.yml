@@ -1,0 +1,37 @@
+name: Auto Update Mississauga Grocery Deals
+
+on:
+  schedule:
+    # 每周四 UTC 13:00 运行（对应多伦多/密西沙加冬令时 08:00 AM / 夏令时 09:00 AM）
+    - cron: '0 13 * * 4'
+  workflow_dispatch: # 允许在 GitHub Actions 页面随时手动点按钮触发
+
+permissions:
+  contents: write
+
+jobs:
+  update-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch latest Mississauga grocery deals
+        run: python scripts/fetch_deals.py
+
+      - name: Commit and push updated deals.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deals.json
+          if git diff --staged --quiet; then
+            echo "No changes to deals.json"
+          else
+            git commit -m "chore: auto-update weekly grocery deals"
+            git push
+          fi

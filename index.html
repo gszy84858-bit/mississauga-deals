@@ -25,19 +25,28 @@
     header {
       background: var(--card);
       border-bottom: 1px solid var(--border);
-      padding: 16px;
+      padding: 14px 16px;
       position: sticky;
       top: 0;
       z-index: 10;
     }
     h1 {
       margin: 0 0 4px;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
     }
     .subtitle {
       margin: 0;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--muted);
+    }
+    .meta-badge {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.75rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
     }
     .store-bar {
       display: flex;
@@ -74,6 +83,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
+      margin-bottom: 10px;
     }
     .store-tag {
       display: inline-block;
@@ -85,28 +95,11 @@
       border-radius: 6px;
       margin-bottom: 6px;
     }
-    .item-name {
-      font-weight: 600;
-      font-size: 1rem;
-    }
-    .item-en {
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 2px;
-    }
-    .price-box {
-      text-align: right;
-      min-width: 76px;
-    }
-    .price {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--accent);
-    }
-    .unit {
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
+    .item-name { font-weight: 600; font-size: 1rem; }
+    .item-en { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+    .price-box { text-align: right; min-width: 82px; }
+    .price { font-size: 1.15rem; font-weight: 700; color: var(--accent); }
+    .unit { font-size: 0.75rem; color: var(--muted); }
     .add-btn {
       margin-top: 6px;
       border: 1px solid var(--accent);
@@ -117,25 +110,45 @@
       font-size: 0.8rem;
       cursor: pointer;
     }
-    .add-btn.picked {
-      background: var(--accent);
-      color: #fff;
-    }
+    .add-btn.picked { background: var(--accent); color: #fff; }
     .list-panel {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 14px;
     }
-    .list-panel h2 {
-      margin: 0 0 8px;
-      font-size: 1rem;
+    .list-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
     }
-    .list-panel ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 0.9rem;
+    .list-header h2 { margin: 0; font-size: 1rem; }
+    .list-actions { display: flex; gap: 6px; }
+    .mini-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 0.78rem;
+      cursor: pointer;
     }
+    .mini-btn.primary {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .group-title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--accent);
+      margin: 10px 0 4px;
+    }
+    .list-panel ul { margin: 0; padding-left: 18px; font-size: 0.88rem; }
+    .list-panel li { margin-bottom: 4px; }
     .bottom-search {
       position: fixed;
       left: 0;
@@ -154,15 +167,14 @@
       font-size: 0.95rem;
       outline: none;
     }
-    .bottom-search input:focus {
-      border-color: var(--accent);
-    }
+    .bottom-search input:focus { border-color: var(--accent); }
   </style>
 </head>
 <body>
   <header>
     <h1>Mississauga Grocery Deals</h1>
     <p class="subtitle">密西沙加本周特价雷达 · 中英双语比价与清单</p>
+    <div class="meta-badge" id="metaBadge">加载特价数据中...</div>
   </header>
 
   <div class="store-bar" id="storeBar"></div>
@@ -170,10 +182,14 @@
   <main>
     <section id="dealsList"></section>
     <section class="list-panel">
-      <h2>我的购物清单 (<span id="pickedCount">0</span>)</h2>
-      <ul id="pickedList">
-        <li>点击上方商品右侧“加入清单”即可勾选</li>
-      </ul>
+      <div class="list-header">
+        <h2>我的购物清单 (<span id="pickedCount">0</span>)</h2>
+        <div class="list-actions">
+          <button class="mini-btn primary" id="copyBtn" onclick="copyList()">复制清单</button>
+          <button class="mini-btn" onclick="clearList()">清空</button>
+        </div>
+      </div>
+      <div id="pickedContainer">点击上方商品右侧“+ 清单”即可勾选</div>
     </section>
   </main>
 
@@ -182,26 +198,27 @@
   </div>
 
   <script>
-    const DEALS = [
-      { id: 1, store: "大统华 T&T", cn: "新鲜鸡中翅", en: "Fresh Chicken Mid-Joint Wings", price: "$5.99", unit: "/ lb" },
-      { id: 2, store: "No Frills", cn: "全脂牛奶 4L", en: "Whole Milk 4L Bag", price: "$5.49", unit: "/ bag" },
-      { id: 3, store: "Food Basics", cn: "温室番茄", en: "Hothouse Tomatoes", price: "$1.49", unit: "/ lb" },
-      { id: 4, store: "元明 Nation", cn: "上海青 / 青江菜", en: "Shanghai Bok Choy", price: "$1.29", unit: "/ lb" },
-      { id: 5, store: "FreshCo", cn: "去骨鸡胸肉", en: "Boneless Skinless Chicken Breast", price: "$4.88", unit: "/ lb" }
-    ];
-
+    const STORAGE_KEY = "mississauga_picked_ids_v1";
+    let DEALS = [];
+    let validPeriod = "";
+    let updatedAt = "";
     let activeStore = "全部";
     let keyword = "";
-    const pickedIds = new Set();
+    const pickedIds = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
 
-    const stores = ["全部", ...Array.from(new Set(DEALS.map(d => d.store)))];
     const storeBar = document.getElementById("storeBar");
     const dealsList = document.getElementById("dealsList");
     const searchInput = document.getElementById("searchInput");
     const pickedCount = document.getElementById("pickedCount");
-    const pickedList = document.getElementById("pickedList");
+    const pickedContainer = document.getElementById("pickedContainer");
+    const metaBadge = document.getElementById("metaBadge");
+
+    function savePicked() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(pickedIds)));
+    }
 
     function renderStores() {
+      const stores = ["全部", ...Array.from(new Set(DEALS.map(d => d.store)))];
       storeBar.innerHTML = "";
       stores.forEach(st => {
         const btn = document.createElement("button");
@@ -219,20 +236,55 @@
     function togglePick(id) {
       if (pickedIds.has(id)) pickedIds.delete(id);
       else pickedIds.add(id);
+      savePicked();
       renderDeals();
       renderPicked();
     }
 
-    function renderPicked() {
+    function clearList() {
+      pickedIds.clear();
+      savePicked();
+      renderDeals();
+      renderPicked();
+    }
+
+    function getGroupedSelected() {
       const selected = DEALS.filter(d => pickedIds.has(d.id));
+      const groups = {};
+      selected.forEach(item => {
+        if (!groups[item.store]) groups[item.store] = [];
+        groups[item.store].push(item);
+      });
+      return { selected, groups };
+    }
+
+    function renderPicked() {
+      const { selected, groups } = getGroupedSelected();
       pickedCount.textContent = selected.length;
       if (!selected.length) {
-        pickedList.innerHTML = "<li>点击上方商品右侧“加入清单”即可勾选</li>";
+        pickedContainer.innerHTML = `<div style="font-size:0.88rem;color:var(--muted);">点击上方商品右侧“+ 清单”即可勾选（刷新自动保留）</div>`;
         return;
       }
-      pickedList.innerHTML = selected
-        .map(d => `<li><strong>[${d.store}]</strong> ${d.cn} (${d.en}) — <b>${d.price}</b> ${d.unit}</li>`)
-        .join("");
+      pickedContainer.innerHTML = Object.entries(groups).map(([store, items]) => `
+        <div class="group-title">📍 ${store}</div>
+        <ul>
+          ${items.map(d => `<li>${d.cn} (${d.en}) — <b>${d.price}</b> ${d.unit}</li>`).join("")}
+        </ul>
+      `).join("");
+    }
+
+    async function copyList() {
+      const { selected, groups } = getGroupedSelected();
+      if (!selected.length) return;
+      const lines = [`🛒 密西沙加本周采购清单 (${validPeriod})`];
+      Object.entries(groups).forEach(([store, items]) => {
+        lines.push(`\n【${store}】`);
+        items.forEach(d => lines.push(`- ${d.cn} (${d.en}): ${d.price} ${d.unit}`));
+      });
+      await navigator.clipboard.writeText(lines.join("\n"));
+      const btn = document.getElementById("copyBtn");
+      btn.textContent = "已复制!";
+      setTimeout(() => { btn.textContent = "复制清单"; }, 1500);
     }
 
     function renderDeals() {
@@ -274,9 +326,23 @@
       renderDeals();
     });
 
-    renderStores();
-    renderDeals();
-    renderPicked();
+    async function init() {
+      try {
+        const res = await fetch(`./deals.json?t=${Date.now()}`);
+        const data = await res.json();
+        DEALS = data.deals || [];
+        validPeriod = data.validPeriod || "";
+        updatedAt = data.updatedAt || "";
+        metaBadge.textContent = `本期有效: ${validPeriod} · 自动同步: ${updatedAt}`;
+        renderStores();
+        renderDeals();
+        renderPicked();
+      } catch (err) {
+        metaBadge.textContent = "特价数据加载失败，请稍后刷新";
+      }
+    }
+
+    init();
   </script>
 </body>
 </html>
