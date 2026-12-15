@@ -1,0 +1,9 @@
+# 只把网站需要的文件上传到 Workers：index.html 和 deals.json
+# 其余文件（抓取脚本、原始数据、配置）不进静态资源包
+raw_items.json
+README.md
+scripts/
+.github/
+.git/
+wrangler.jsonc
+.assetsignore

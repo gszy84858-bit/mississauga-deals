@@ -1,0 +1,14 @@
+{
+  // Worker 名称决定访问域名：https://mississauga-deals.gszy84858.workers.dev
+  // 必须与 Cloudflare 中现有 Worker 的名称一致
+  "name": "mississauga-deals",
+
+  // 设为配置当天的日期
+  "compatibility_date": "2026-12-15",
+
+  // 纯静态站：只声明资源目录，不需要 Worker 脚本（main 字段）
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
