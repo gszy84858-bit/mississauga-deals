@@ -1,45 +1,18 @@
 {
-  "validPeriod": "Dec 10 – Dec 16, 2026",
-  "updatedAt": "2026-12-15 15:08 EST",
+  "validPeriod": "Dec 17 – Dec 23, 2026",
+  "updatedAt": "2026-12-17 13:13 EST",
   "deals": [
     {
       "id": 1,
-      "store": "No Frills",
-      "cn": "鸡胸肉",
-      "en": "CHICKEN BREAST",
-      "price": "$4.44",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
+      "store": "FreshCo",
+      "cn": "compliments extra lean 绞 鸡肉 450 g",
+      "en": "Compliments Extra Lean Ground Chicken 450 g",
+      "price": "$7.00",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8269142"
     },
     {
       "id": 2,
-      "store": "Food Basics",
-      "cn": "prime, mina halal, 新鲜 from the farm or zabiha halal 新鲜 去骨去皮 鸡胸肉 家庭装",
-      "en": "PRIME, MINA HALAL, FRESH FROM THE FARM OR ZABIHA HALAL FRESH BONELESS SKINLESS CHICKEN BREAST FAMILY PACK",
-      "price": "$4.98",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
-    },
-    {
-      "id": 3,
-      "store": "FreshCo",
-      "cn": "select valley 鸡胸肉 冷冻 1 kg",
-      "en": "Select Valley Chicken Breast Frozen 1 kg",
-      "price": "$8.00",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
-    },
-    {
-      "id": 4,
-      "store": "Food Basics",
-      "cn": "prime raised without antibiotics 新鲜 鸡肉 鸡腿 家庭装",
-      "en": "PRIME RAISED WITHOUT ANTIBIOTICS FRESH CHICKEN DRUMSTICKS FAMILY PACK",
-      "price": "$4.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
-    },
-    {
-      "id": 5,
       "store": "Oceans",
       "cn": "新鲜 longkong special 鸡肉",
       "en": "Fresh Longkong Special Chicken",
@@ -48,7 +21,7 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 6,
+      "id": 3,
       "store": "大统华 T&T",
       "cn": "鸡腿",
       "en": "CHICKEN LEG",
@@ -57,25 +30,7 @@
       "sourceUrl": "https://flipp.com/flyers/8267795"
     },
     {
-      "id": 7,
-      "store": "Oceans",
-      "cn": "general 鸡肉",
-      "en": "General Chicken",
-      "price": "$9.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8278332"
-    },
-    {
-      "id": 8,
-      "store": "No Frills",
-      "cn": "sufra® halal 鸡腿, up to 1.6 kg",
-      "en": "SUFRA® HALAL CHICKEN LEGS, up to 1.6 kg",
-      "price": "$16.00",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
-    },
-    {
-      "id": 9,
+      "id": 4,
       "store": "大统华 T&T",
       "cn": "鸡腿 meat 实惠装",
       "en": "CHICKEN LEG MEAT VALUE PACK",
@@ -84,61 +39,34 @@
       "sourceUrl": "https://flipp.com/flyers/8267795"
     },
     {
-      "id": 10,
+      "id": 5,
+      "store": "Oceans",
+      "cn": "general 鸡肉",
+      "en": "General Chicken",
+      "price": "$9.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8278332"
+    },
+    {
+      "id": 6,
       "store": "No Frills",
-      "cn": "pc® blue menu® 绞 鸡肉, 454 g",
-      "en": "PC® BLUE MENU® GROUND CHICKEN, 454 G",
-      "price": "$9.00",
+      "cn": "marcangelo 鸡肉 烤肉, 600 g",
+      "en": "MARCANGELO CHICKEN ROAST, 600 g",
+      "price": "$14.00",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
+      "sourceUrl": "https://flipp.com/flyers/8278006"
     },
     {
-      "id": 11,
-      "store": "FreshCo",
-      "cn": "maple leaf bacon 65-375 g, breakfast sausages 300 g or shredded 鸡肉 250 g",
-      "en": "Maple Leaf Bacon 65-375 g, Breakfast Sausages 300 g or Shredded Chicken 250 g",
-      "price": "$6.99",
+      "id": 7,
+      "store": "No Frills",
+      "cn": "schneiders schnitzel, 450 g, dip, 530 g or prime 鸡肉 meatballs, 700 g",
+      "en": "SCHNEIDERS SCHNITZEL, 450 g, DIP, 530 g or PRIME CHICKEN MEATBALLS, 700 g",
+      "price": "$10.00",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
+      "sourceUrl": "https://flipp.com/flyers/8278006"
     },
     {
-      "id": 12,
-      "store": "Oceans",
-      "cn": "牛肉 omasum",
-      "en": "Beef Omasum",
-      "price": "$4.99",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8278332"
-    },
-    {
-      "id": 13,
-      "store": "Oceans",
-      "cn": "best choice 牛腩 roll",
-      "en": "Best Choice Beef Brisket Roll",
-      "price": "$6.99",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8278332"
-    },
-    {
-      "id": 14,
-      "store": "Oceans",
-      "cn": "新鲜 easy cook 去骨 牛肉 hind shank aaa",
-      "en": "Fresh Easy Cook Boneless Beef Hind Shank AAA",
-      "price": "$6.49",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8278332"
-    },
-    {
-      "id": 15,
-      "store": "Oceans",
-      "cn": "安格斯 去骨 牛肉 rib eye steak",
-      "en": "Angus Boneless Beef Rib Eye Steak",
-      "price": "$23.99",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8278332"
-    },
-    {
-      "id": 16,
+      "id": 8,
       "store": "Oceans",
       "cn": "新鲜 安格斯 带骨 牛短肋",
       "en": "Fresh Angus Bone In Beef Short Rib",
@@ -147,7 +75,43 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 17,
+      "id": 9,
+      "store": "Oceans",
+      "cn": "牛肉 omasum",
+      "en": "Beef Omasum",
+      "price": "$4.99",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8278332"
+    },
+    {
+      "id": 10,
+      "store": "Oceans",
+      "cn": "新鲜 easy cook 去骨 牛肉 hind shank aaa",
+      "en": "Fresh Easy Cook Boneless Beef Hind Shank AAA",
+      "price": "$6.49",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8278332"
+    },
+    {
+      "id": 11,
+      "store": "Oceans",
+      "cn": "安格斯 去骨 牛肉 rib eye steak",
+      "en": "Angus Boneless Beef Rib Eye Steak",
+      "price": "$23.99",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8278332"
+    },
+    {
+      "id": 12,
+      "store": "Oceans",
+      "cn": "best choice 牛腩 roll",
+      "en": "Best Choice Beef Brisket Roll",
+      "price": "$6.99",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8278332"
+    },
+    {
+      "id": 13,
       "store": "大统华 T&T",
       "cn": "认证 安格斯 牛短肋",
       "en": "CERTIFIED ANGUS BEEF SHORT RIB",
@@ -156,16 +120,7 @@
       "sourceUrl": "https://flipp.com/flyers/8267795"
     },
     {
-      "id": 18,
-      "store": "No Frills",
-      "cn": "牛肉 bottom blade 烤肉",
-      "en": "BEEF BOTTOM BLADE ROAST",
-      "price": "$8.99",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
-    },
-    {
-      "id": 19,
+      "id": 14,
       "store": "大统华 T&T",
       "cn": "rwa 牛肉肋眼",
       "en": "RWA Beef Ribeye",
@@ -174,16 +129,7 @@
       "sourceUrl": "https://flipp.com/flyers/8267795"
     },
     {
-      "id": 20,
-      "store": "大统华 T&T",
-      "cn": "认证 安格斯 牛肩肉 roll- roll, 340g",
-      "en": "CERTIFIED ANGUS BEEF CHUCK ROLL- ROLL, 340G",
-      "price": "$13.99",
-      "unit": "/ea",
-      "sourceUrl": "https://flipp.com/flyers/8267795"
-    },
-    {
-      "id": 21,
+      "id": 15,
       "store": "大统华 T&T",
       "cn": "牛肩肉 roll - roll",
       "en": "BEEF CHUCK ROLL - ROLL",
@@ -192,7 +138,43 @@
       "sourceUrl": "https://flipp.com/flyers/8267795"
     },
     {
-      "id": 22,
+      "id": 16,
+      "store": "No Frills",
+      "cn": "牛肉 rib finger meat",
+      "en": "BEEF RIB FINGER MEAT",
+      "price": "$8.88",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 17,
+      "store": "No Frills",
+      "cn": "extra lean 绞 牛肉",
+      "en": "EXTRA LEAN GROUND BEEF",
+      "price": "$8.99",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 18,
+      "store": "Food Basics",
+      "cn": "medium 绞 牛肉 家庭装",
+      "en": "MEDIUM GROUND BEEF FAMILY PACK",
+      "price": "$7.49",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 19,
+      "store": "大统华 T&T",
+      "cn": "认证 安格斯 牛肩肉 roll- roll, 340g",
+      "en": "CERTIFIED ANGUS BEEF CHUCK ROLL- ROLL, 340G",
+      "price": "$13.99",
+      "unit": "/ea",
+      "sourceUrl": "https://flipp.com/flyers/8267795"
+    },
+    {
+      "id": 20,
       "store": "Oceans",
       "cn": "新鲜 去骨 五花肉",
       "en": "Fresh Boneless Pork Belly",
@@ -201,7 +183,7 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 23,
+      "id": 21,
       "store": "Oceans",
       "cn": "regular 绞 猪肉",
       "en": "Regular Ground Pork",
@@ -210,7 +192,7 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 24,
+      "id": 22,
       "store": "Oceans",
       "cn": "bbq 猪肋排",
       "en": "BBQ Pork Spare Ribs",
@@ -219,22 +201,40 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 25,
-      "store": "Food Basics",
-      "cn": "新鲜 带骨 猪肉 combination chops",
-      "en": "FRESH BONE-IN PORK COMBINATION CHOPS",
-      "price": "$2.99",
+      "id": 23,
+      "store": "FreshCo",
+      "cn": "fletcher's 猪肉 cottage roll cured 8.80/kg",
+      "en": "Fletcher's Pork Cottage Roll Cured 8.80/kg",
+      "price": "$3.99",
       "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
+      "sourceUrl": "https://flipp.com/flyers/8269142"
+    },
+    {
+      "id": 24,
+      "store": "Food Basics",
+      "cn": "swiss chalet bbq 猪背肋排",
+      "en": "SWISS CHALET BBQ PORK BACK RIBS",
+      "price": "$11.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 25,
+      "store": "大统华 T&T",
+      "cn": "猪肉 back rib 实惠装",
+      "en": "Pork Back Rib Value Pack",
+      "price": "$4.99",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8267795"
     },
     {
       "id": 26,
       "store": "No Frills",
-      "cn": "lean 绞 牛肉 & 猪肉",
-      "en": "LEAN GROUND BEEF & PORK",
-      "price": "$7.00",
+      "cn": "whole 猪肉 picnic",
+      "en": "WHOLE PORK PICNIC",
+      "price": "$1.99",
       "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
+      "sourceUrl": "https://flipp.com/flyers/8278006"
     },
     {
       "id": 27,
@@ -247,33 +247,51 @@
     },
     {
       "id": 28,
-      "store": "大统华 T&T",
-      "cn": "猪肉 back rib 实惠装",
-      "en": "Pork Back Rib Value Pack",
-      "price": "$4.99",
+      "store": "FreshCo",
+      "cn": "lou's peameal bacon cured 去骨 猪肉 loin rolled in cornmeal 6.59/kg",
+      "en": "Lou's Peameal Bacon Cured Boneless Pork Loin Rolled In Cornmeal 6.59/kg",
+      "price": "$2.99",
       "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8267795"
+      "sourceUrl": "https://flipp.com/flyers/8269142"
     },
     {
       "id": 29,
       "store": "No Frills",
-      "cn": "marcangelo marinated 猪排",
-      "en": "MARCANGELO MARINATED PORK CHOPS",
-      "price": "$8.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
+      "cn": "五花肉 portions",
+      "en": "PORK BELLY PORTIONS",
+      "price": "$5.48",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
     },
     {
       "id": 30,
-      "store": "No Frills",
-      "cn": "marcangelo 猪肉 sausages, 500/675 g",
-      "en": "MARCANGELO PORK SAUSAGES, 500/675 G",
-      "price": "$7.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
+      "store": "Food Basics",
+      "cn": "legacy cured 去骨 猪肉 loin or reser's hash browns 土豆",
+      "en": "LEGACY CURED BONELESS PORK LOIN OR RESER'S HASH BROWNS POTATOES",
+      "price": "$3.99",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
     },
     {
       "id": 31,
+      "store": "Food Basics",
+      "cn": "新鲜 去骨 猪肉 combination chops or lean 绞 猪肉",
+      "en": "FRESH BONELESS PORK COMBINATION CHOPS OR LEAN GROUND PORK",
+      "price": "$4.99",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 32,
+      "store": "Food Basics",
+      "cn": "authentic 新鲜 猪肉 sausages",
+      "en": "AUTHENTIC FRESH PORK SAUSAGES",
+      "price": "$5.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 33,
       "store": "大统华 T&T",
       "cn": "rwa 猪排 实惠装",
       "en": "RWA PORK CHOP VALUE PACK",
@@ -282,43 +300,34 @@
       "sourceUrl": "https://flipp.com/flyers/8267795"
     },
     {
-      "id": 32,
-      "store": "Food Basics",
-      "cn": "selection 新鲜 猪肉 sausages 家庭装",
-      "en": "SELECTION FRESH PORK SAUSAGES FAMILY PACK",
-      "price": "$4.49",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
-    },
-    {
-      "id": 33,
-      "store": "Food Basics",
-      "cn": "lactantia purfiltre 牛奶",
-      "en": "LACTANTIA PURFILTRE MILK",
-      "price": "$3.98",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
-    },
-    {
       "id": 34,
       "store": "Food Basics",
-      "cn": "natrel fine filtered 牛奶",
-      "en": "NATREL FINE FILTERED MILK",
-      "price": "$6.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
+      "cn": "新鲜 去骨 猪肉 combination chops or lean 绞 猪肉 家庭装",
+      "en": "FRESH BONELESS PORK COMBINATION CHOPS OR LEAN GROUND PORK FAMILY PACK",
+      "price": "$4.99",
+      "unit": "/lb",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
     },
     {
       "id": 35,
       "store": "No Frills",
-      "cn": "neilson trustaste microfiltered 牛奶 4 l or lactose free 牛奶 2 l",
-      "en": "NEILSON TRUSTASTE MICROFILTERED MILK 4 L or LACTOSE FREE MILK 2 L",
-      "price": "$4.99",
+      "cn": "neilson trutaste 牛奶, 2 l or international delight coffee enhancer, 946 ml",
+      "en": "NEILSON TRUTASTE MILK, 2 L or INTERNATIONAL DELIGHT COFFEE ENHANCER, 946 mL",
+      "price": "$3.99",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
+      "sourceUrl": "https://flipp.com/flyers/8278006"
     },
     {
       "id": 36,
+      "store": "Food Basics",
+      "cn": "divya peanut chikki or parliament 牛奶 rusk",
+      "en": "DIVYA PEANUT CHIKKI OR PARLIAMENT MILK RUSK",
+      "price": "$3.49",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 37,
       "store": "Oceans",
       "cn": "大号 白 鸡蛋",
       "en": "Large White Egg",
@@ -327,22 +336,13 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 37,
+      "id": 38,
       "store": "Oceans",
       "cn": "burnbrae 大号 白 鸡蛋",
       "en": "Burnbrae Large White Eggs",
       "price": "$7.99",
       "unit": "/pk",
       "sourceUrl": "https://flipp.com/flyers/8278332"
-    },
-    {
-      "id": 38,
-      "store": "No Frills",
-      "cn": "gray ridge or prestige grade a 大号 白 鸡蛋, 18 pack",
-      "en": "GRAY RIDGE OR PRESTIGE GRADE A LARGE WHITE EGGS, 18 PACK",
-      "price": "$4.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
     },
     {
       "id": 39,
@@ -356,86 +356,50 @@
     {
       "id": 40,
       "store": "Food Basics",
-      "cn": "burnbrae 鸡蛋 bakes or bites",
-      "en": "BURNBRAE EGG BAKES OR BITES",
-      "price": "$6.99",
+      "cn": "selection 大号 鸡蛋",
+      "en": "SELECTION LARGE EGGS",
+      "price": "$2.98",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
+      "sourceUrl": "https://flipp.com/flyers/8264209"
     },
     {
       "id": 41,
-      "store": "Food Basics",
-      "cn": "dempster's 面包 675 g 面包坯 8's",
-      "en": "DEMPSTER'S BREAD 675 G BUNS 8'S",
-      "price": "$2.69",
+      "store": "FreshCo",
+      "cn": "compliments 大号 鸡蛋 30 pk",
+      "en": "Compliments Large Eggs 30 pk",
+      "price": "$7.99",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
+      "sourceUrl": "https://flipp.com/flyers/8269142"
     },
     {
       "id": 42,
-      "store": "FreshCo",
-      "cn": "dempster's 白 or whole wheat 面包 675 g",
-      "en": "Dempster's White or Whole Wheat Bread 675 g",
-      "price": "$2.99",
+      "store": "No Frills",
+      "cn": "pc free run 大号 brown 鸡蛋, 12 pack",
+      "en": "PC FREE RUN LARGE BROWN EGGS, 12 PACK",
+      "price": "$6.50",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
+      "sourceUrl": "https://flipp.com/flyers/8278006"
     },
     {
       "id": 43,
       "store": "FreshCo",
-      "cn": "natural bakery rye 面包 500 g or compliments tortillas 340 g",
-      "en": "Natural Bakery Rye Bread 500 g or Compliments Tortillas 340 g",
-      "price": "$2.79",
+      "cn": "villaggio 面包 550-675 g or 面包坯 6-8 pk",
+      "en": "Villaggio Bread 550-675 g or Buns 6-8 pk",
+      "price": "$2.89",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
+      "sourceUrl": "https://flipp.com/flyers/8269138"
     },
     {
       "id": 44,
-      "store": "Food Basics",
-      "cn": "stonemill 面包",
-      "en": "STONEMILL BREAD",
-      "price": "$4.49",
+      "store": "FreshCo",
+      "cn": "new york style garlic 面包 3 pk",
+      "en": "New York Style Garlic Bread 3 pk",
+      "price": "$5.00",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
+      "sourceUrl": "https://flipp.com/flyers/8269142"
     },
     {
       "id": 45,
-      "store": "FreshCo",
-      "cn": "freshco sourdough or pumpernickel 面包 540-610 g",
-      "en": "Freshco Sourdough or Pumpernickel Bread 540-610 g",
-      "price": "$3.00",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
-    },
-    {
-      "id": 46,
-      "store": "No Frills",
-      "cn": "d'italiano 面包, 620/675 g or 面包坯, 6/8's",
-      "en": "D'ITALIANO BREAD, 620/675 g or BUNS, 6/8's",
-      "price": "$3.00",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
-    },
-    {
-      "id": 47,
-      "store": "No Frills",
-      "cn": "suraj® 馕, 10's 馕",
-      "en": "SURAJ® NAAN, 10's naan",
-      "price": "$4.50",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
-    },
-    {
-      "id": 48,
-      "store": "大统华 T&T",
-      "cn": "multi-grain 面包 400g",
-      "en": "MULTI-GRAIN BREAD 400G",
-      "price": "$5.50",
-      "unit": "/ea",
-      "sourceUrl": "https://flipp.com/flyers/8267795"
-    },
-    {
-      "id": 49,
       "store": "Oceans",
       "cn": "wonder wheat/白/fibre/thin切片 面包 675g",
       "en": "Wonder Wheat/White/Fibre/Thin Sliced Bread 675g",
@@ -444,70 +408,133 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
+      "id": 46,
+      "store": "大统华 T&T",
+      "cn": "multi-grain 面包 400g",
+      "en": "MULTI-GRAIN BREAD 400G",
+      "price": "$5.50",
+      "unit": "/ea",
+      "sourceUrl": "https://flipp.com/flyers/8267795"
+    },
+    {
+      "id": 47,
+      "store": "No Frills",
+      "cn": "wonder 面包, 675 g or 面包坯, 8's",
+      "en": "WONDER BREAD, 675 g or BUNS, 8's",
+      "price": "$2.50",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 48,
+      "store": "Food Basics",
+      "cn": "面包",
+      "en": "POGO ORIGINAL BREADED SAUSAGE",
+      "price": "$16.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 49,
+      "store": "Food Basics",
+      "cn": "irresistibles 面包 or rolls",
+      "en": "IRRESISTIBLES BREAD OR ROLLS",
+      "price": "$2.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
       "id": 50,
+      "store": "No Frills",
+      "cn": "rudolph's 面包, 500 g",
+      "en": "RUDOLPH'S BREAD, 500 g",
+      "price": "$3.00",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 51,
+      "store": "Food Basics",
+      "cn": "villaggio 面包 or 面包坯 or dempster's hole grain 面包",
+      "en": "VILLAGGIO BREAD OR BUNS OR DEMPSTER'S HOLE GRAIN BREAD",
+      "price": "$2.98",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 52,
+      "store": "Food Basics",
+      "cn": "villaggio 面包, 面包坯 or dempster's hole grain 面包",
+      "en": "VILLAGGIO BREAD, BUNS OR DEMPSTER'S HOLE GRAIN BREAD",
+      "price": "$2.98",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 53,
+      "store": "Food Basics",
+      "cn": "sun-maid or dempster's cinnamon raisin 面包",
+      "en": "SUN-MAID OR DEMPSTER'S CINNAMON RAISIN BREAD",
+      "price": "$4.49",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 54,
+      "store": "FreshCo",
+      "cn": "compliments garlic toast or 面包 sticks 550-638 g",
+      "en": "Compliments Garlic Toast or Bread Sticks 550-638 g",
+      "price": "$4.00",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8269138"
+    },
+    {
+      "id": 55,
+      "store": "Food Basics",
+      "cn": "lpc 土豆",
+      "en": "LPC POTATOES",
+      "price": "$2.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 56,
+      "store": "No Frills",
+      "cn": "pc® little gems™ 红, 黄 or mixed mini 土豆, 680 g",
+      "en": "PC® LITTLE GEMS™ RED, YELLOW or MIXED MINI POTATOES, 680 G",
+      "price": "$3.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 57,
+      "store": "No Frills",
+      "cn": "红, 褐皮 or 黄 土豆, 10 lb bag",
+      "en": "RED, RUSSET or YELLOW POTATOES, 10 LB BAG",
+      "price": "$3.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 58,
       "store": "Food Basics",
       "cn": "黄 flesh, 白, 红 or 褐皮 土豆",
       "en": "YELLOW FLESH, WHITE, RED OR RUSSET POTATOES",
       "price": "$3.99",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
+      "sourceUrl": "https://flipp.com/flyers/8264209"
     },
     {
-      "id": 51,
+      "id": 59,
       "store": "FreshCo",
-      "cn": "mccain premium 土豆 1.45-1.8 kg",
-      "en": "McCain Premium Potatoes 1.45-1.8 kg",
-      "price": "$5.99",
+      "cn": "the little 土豆 co. mini 土豆 黄, 红 or 3 lb product of ontario, canada no. 1, 1.36 kg",
+      "en": "The Little Potato Co. Mini Potatoes Yellow, Red or 3 lb Product of Ontario, Canada No. 1, 1.36 Kg",
+      "price": "$6.00",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
+      "sourceUrl": "https://flipp.com/flyers/8269142"
     },
     {
-      "id": 52,
-      "store": "No Frills",
-      "cn": "红, 褐皮 or 黄 土豆",
-      "en": "RED, RUSSET or YELLOW POTATOES",
-      "price": "$3.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
-    },
-    {
-      "id": 53,
-      "store": "No Frills",
-      "cn": "pc® little gems™ mixed, 红 or 黄 mini 土豆",
-      "en": "PC® LITTLE GEMS™ MIXED, RED OR YELLOW MINI POTATOES",
-      "price": "$3.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
-    },
-    {
-      "id": 54,
-      "store": "FreshCo",
-      "cn": "compliments 黄 土豆 10 lb product of canada, canada no. i, 4.54 kg or romaine hearts 3 pk product of usa",
-      "en": "Compliments Yellow Potatoes 10 lb Product of Canada, Canada No. I, 4.54 kg or Romaine Hearts 3 pk Product of USA",
-      "price": "$4.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
-    },
-    {
-      "id": 55,
-      "store": "FreshCo",
-      "cn": "compliments 黄 土豆 10 lb product of canada, canada no. 1, 4.54 kg or romaine hearts 3 pk product of usa",
-      "en": "Compliments Yellow Potatoes 10 lb Product of Canada, Canada No. 1, 4.54 kg or Romaine Hearts 3 pk Product of USA",
-      "price": "$4.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260405"
-    },
-    {
-      "id": 56,
-      "store": "Food Basics",
-      "cn": "红 delicious 苹果",
-      "en": "RED DELICIOUS APPLES",
-      "price": "$1.99",
-      "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
-    },
-    {
-      "id": 57,
+      "id": 60,
       "store": "大统华 T&T",
       "cn": "dazzle 苹果",
       "en": "DAZZLE APPLE",
@@ -516,16 +543,7 @@
       "sourceUrl": "https://flipp.com/flyers/8267795"
     },
     {
-      "id": 58,
-      "store": "No Frills",
-      "cn": "farmer's market™ ambrosia, royal gala, mcintosh 苹果 or kiwi",
-      "en": "FARMER'S MARKET™ AMBROSIA, ROYAL GALA, MCINTOSH APPLES OR KIWI",
-      "price": "$4.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
-    },
-    {
-      "id": 59,
+      "id": 61,
       "store": "Oceans",
       "cn": "ambrosia 苹果",
       "en": "Ambrosia Apple",
@@ -534,16 +552,25 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 60,
+      "id": 62,
       "store": "FreshCo",
-      "cn": "navel oranges product of usa or 红 prince 苹果 product of ontario, canada extra fancy grade 2.12/kg",
-      "en": "Navel Oranges Product of USA or Red Prince Apples Product of Ontario, Canada Extra Fancy Grade 2.12/kg",
-      "price": "$0.96",
+      "cn": "ambrosia or 红 delicious 苹果 product of ontario, canada extra fancy 4.39/kg",
+      "en": "Ambrosia or Red Delicious Apples Product of Ontario, Canada Extra Fancy 4.39/kg",
+      "price": "$1.99",
       "unit": "/lb",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
+      "sourceUrl": "https://flipp.com/flyers/8269142"
     },
     {
-      "id": 61,
+      "id": 63,
+      "store": "No Frills",
+      "cn": "farmer's market™ ambrosia, gala or mcintosh 苹果, 4 lb bag",
+      "en": "FARMER'S MARKET™ AMBROSIA, GALA or MCINTOSH APPLES, 4 LB BAG",
+      "price": "$4.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 64,
       "store": "Oceans",
       "cn": "sugar 苹果",
       "en": "Sugar Apple",
@@ -552,25 +579,25 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 62,
-      "store": "FreshCo",
-      "cn": "compliments 胡萝卜 or 洋葱 3 lb product of canada, canada no. 1, 1.36 kg",
-      "en": "Compliments Carrots or Onions 3 lb Product of Canada, Canada No. 1, 1.36 kg",
-      "price": "$2.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
-    },
-    {
-      "id": 63,
+      "id": 65,
       "store": "No Frills",
-      "cn": "farmer's market™ 红 洋葱, 3 lb bag",
-      "en": "FARMER'S MARKET™ RED ONIONS, 3 LB BAG",
+      "cn": "farmer's market™ 胡萝卜, 黄 洋葱, 红 beets, 10 lb bag",
+      "en": "FARMER'S MARKET™ CARROTS, YELLOW ONIONS, RED BEETS, 10 LB BAG",
       "price": "$3.99",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
+      "sourceUrl": "https://flipp.com/flyers/8278006"
     },
     {
-      "id": 64,
+      "id": 66,
+      "store": "No Frills",
+      "cn": "farmer's market™ 红 洋葱,3 lb bag or romaine hearts, pkg of 2",
+      "en": "FARMER'S MARKET™ RED ONIONS,3 LB BAG or ROMAINE HEARTS, PKG OF 2",
+      "price": "$3.99",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 67,
       "store": "Oceans",
       "cn": "小号 洋葱",
       "en": "Small Onions",
@@ -579,25 +606,16 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 65,
+      "id": 68,
       "store": "FreshCo",
-      "cn": "cilantro, 葱, curly or plain parsley product of usa or mexico",
-      "en": "Cilantro, Green Onions, Curly or Plain Parsley Product of USA or Mexico",
-      "price": "$1.29",
+      "cn": "qilla 香米 大米 or lal qilla sella 大米 4.54 kg selected varieties",
+      "en": "Qilla Basmati Rice or Lal Qilla Sella Rice 4.54 kg Selected Varieties",
+      "price": "$12.99",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
+      "sourceUrl": "https://flipp.com/flyers/8269142"
     },
     {
-      "id": 66,
-      "store": "FreshCo",
-      "cn": "mr. goudas 大米 8 kg",
-      "en": "Mr. Goudas Rice 8 kg",
-      "price": "$13.96",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260455"
-    },
-    {
-      "id": 67,
+      "id": 69,
       "store": "Oceans",
       "cn": "y&y glutinous 大米 flour/大米 flour 400g",
       "en": "Y&Y Glutinous Rice Flour/Rice Flour 400g",
@@ -606,31 +624,13 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 68,
-      "store": "Food Basics",
-      "cn": "noor or parliament 香米 大米",
-      "en": "NOOR OR PARLIAMENT BASMATI RICE",
-      "price": "$6.98",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
-    },
-    {
-      "id": 69,
-      "store": "Food Basics",
-      "cn": "india gate, lal qilla or noor supreme sella 香米 大米",
-      "en": "INDIA GATE, LAL QILLA OR NOOR SUPREME SELLA BASMATI RICE",
-      "price": "$11.99",
-      "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
-    },
-    {
       "id": 70,
       "store": "Food Basics",
-      "cn": "campbell's condensed soup or ben's original fast & fancy 大米",
-      "en": "CAMPBELL'S CONDENSED SOUP OR BEN'S ORIGINAL FAST & FANCY RICE",
-      "price": "$0.99",
+      "cn": "parliament gold, qilla premium, eravat or lal qilla 香米 大米",
+      "en": "PARLIAMENT GOLD, QILLA PREMIUM, ERAVAT OR LAL QILLA BASMATI RICE",
+      "price": "$9.99",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8260167"
+      "sourceUrl": "https://flipp.com/flyers/8264209"
     },
     {
       "id": 71,
@@ -643,6 +643,33 @@
     },
     {
       "id": 72,
+      "store": "大统华 T&T",
+      "cn": "mp st25 premium fragrant 大米, 5kg",
+      "en": "MP ST25 PREMIUM FRAGRANT RICE, 5KG",
+      "price": "$16.97",
+      "unit": "/ea",
+      "sourceUrl": "https://flipp.com/flyers/8267795"
+    },
+    {
+      "id": 73,
+      "store": "No Frills",
+      "cn": "rooster® 大米, 2 kg",
+      "en": "ROOSTER® RICE, 2 kg",
+      "price": "$6.88",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8278006"
+    },
+    {
+      "id": 74,
+      "store": "Food Basics",
+      "cn": "unico italian style 大米",
+      "en": "UNICO ITALIAN STYLE RICE",
+      "price": "$3.69",
+      "unit": "/ ea",
+      "sourceUrl": "https://flipp.com/flyers/8264209"
+    },
+    {
+      "id": 75,
       "store": "Oceans",
       "cn": "sticky 大米 in lotus leaf",
       "en": "Sticky Rice In Lotus Leaf",
@@ -651,22 +678,13 @@
       "sourceUrl": "https://flipp.com/flyers/8278332"
     },
     {
-      "id": 73,
-      "store": "No Frills",
-      "cn": "速食米, 1.2 / 1.4 kg",
-      "en": "MINUTE RICE, 1.2 / 1.4 kg",
-      "price": "$6.00",
+      "id": 76,
+      "store": "Food Basics",
+      "cn": "tilda 香米 大米",
+      "en": "TILDA BASMATI RICE",
+      "price": "$5.99",
       "unit": "/ ea",
-      "sourceUrl": "https://flipp.com/flyers/8259735"
-    },
-    {
-      "id": 74,
-      "store": "大统华 T&T",
-      "cn": "mp st25 premium fragrant 大米, 5kg",
-      "en": "MP ST25 PREMIUM FRAGRANT RICE, 5KG",
-      "price": "$16.97",
-      "unit": "/ea",
-      "sourceUrl": "https://flipp.com/flyers/8267795"
+      "sourceUrl": "https://flipp.com/flyers/8264209"
     }
   ]
 }
